@@ -1,0 +1,4 @@
+interface:
+  display_name: "ESP32 CareSense Provisioning"
+  short_description: "Provision CareSense ESP32-S3 nodes safely."
+  default_prompt: "Use this skill to flash, provision, and stage CareSense ESP32-S3 nodes from the current CareSense repository using safe dry-run wrappers and four-node deployment guidance."
